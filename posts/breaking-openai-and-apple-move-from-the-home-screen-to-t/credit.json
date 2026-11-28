@@ -1,12 +1,17 @@
 {
- "provider": "Wikimedia Commons",
- "title": "Pano of Golden Gate Bridge and San Francisco from Twin Peaks 1 1.jpg",
- "author": "Brocken Inaglory",
+ "provider": "euronews.com",
+ "title": "Lead image from euronews.com",
+ "author": "euronews.com",
  "author_url": "",
- "license": "CC BY-SA 4.0",
- "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
- "source_url": "https://commons.wikimedia.org/wiki/File:Pano_of_Golden_Gate_Bridge_and_San_Francisco_from_Twin_Peaks_1_1.jpg",
- "library": true,
- "key": "library/USA/02.webp",
- "query": "USA library"
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 6.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://images.euronews.com/articles/stories/10/01/23/55/1200x675_cmsv2_f1468341-f5b7-5250-8da2-e66c89c4c25a-10012355.jpg"
 }
