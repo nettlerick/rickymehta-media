@@ -1,0 +1,17 @@
+{
+ "provider": "cnbc.com",
+ "title": "Lead image from cnbc.com",
+ "author": "Getty Images",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 6.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "Getty Images",
+ "key": "https://image.cnbcfm.com/api/v1/image/108560397-1795978106948-gettyimages-2188101069-776246284_02_ujevay1k.jpeg?v=1795978172&w=1920&h=1080"
+}
