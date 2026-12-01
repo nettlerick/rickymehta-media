@@ -1,3 +1,6 @@
-19:25:07 1 posts need photos; doing up to 12
-19:25:24 breaking-anthropic-breaks-the-post-quantum-seal-and-hits | ML-KEM | tried: [('source', 6.0, 7.0)]
-19:25:25 ok breaking-anthropic-breaks-the-post-quantum-seal-and-hits | cited source image | Lead image from theguardian.com | Image from cited source
+07:25:06 1 posts need photos; doing up to 12
+07:25:10 source page https://tecnoblog.net/noticias/android-17-jovi-comeca-a-libe: HTTP Error 403: Forbidden
+07:25:10 source page https://tecnoblog.net/noticias/android-17-jovi-comeca-a-libe: HTTP Error 403: Forbidden
+07:25:10 source page https://www.finextra.com/pressarticle/111519/aci-worldwide-a: HTTP Error 403: Forbidden
+07:26:02 november-2026-when-the-ai-trade-hit-the-physical-wall | ChatGPT | tried: [('source', 6.0, 2.0), ('source', 6.0, 2.0), ('source', 6.0, 2.0), ('source', 6.0, 2.0), ('product', None, None), ('product', 6.0, 2.0), ('product', 8.0, 2.0), ('product', 7.0, 2.0), ('region', 6.0, 2.0), ('region', None, None), ('region', 8.0, 2.0)]
+07:26:03 ok november-2026-when-the-ai-trade-hit-the-physical-wall | City of London | Tower Bridge from London City Hall 2015.jpg | CC BY-SA 4.0
