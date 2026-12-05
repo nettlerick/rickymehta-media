@@ -1,0 +1,17 @@
+{
+ "provider": "scmp.com",
+ "title": "Lead image from scmp.com",
+ "author": "scmp.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 8.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/05/4f350efd-8391-40c6-929f-2bf5c45bf640_12ef4599.jpg?itok=HZvPKktB&v=1796463996"
+}
