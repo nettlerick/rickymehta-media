@@ -1,0 +1,17 @@
+{
+ "provider": "cnbc.com",
+ "title": "Lead image from cnbc.com",
+ "author": "Getty Images",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 8.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "Getty Images",
+ "key": "https://image.cnbcfm.com/api/v1/image/108563686-1796314675161-gettyimages-2308091882-cs015049_8ab6yjj2.jpeg?v=1796314692&w=1920&h=1080"
+}
