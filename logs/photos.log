@@ -1,3 +1,5 @@
-15:25:04 1 posts need photos; doing up to 12
-15:25:18 breaking-openai-and-anthropic-reject-pause-as-ai-threate | OpenAI unreleased AI model | tried: [('source', 6.0, 7.0)]
-15:25:19 ok breaking-openai-and-anthropic-reject-pause-as-ai-threate | cited source image | Lead image from cityam.com | Image from cited source
+19:26:45 2 posts need photos; doing up to 12
+19:27:39 eu-europe-s-six-year-power-queue-and-the-end-of-cloud-ex | None | tried: [('source', 8.0, 5.0), ('source', 2.0, 3.0), ('source', 6.0, 2.0), ('source', 6.0, 2.0), ('product', 6.0, 2.0), ('product', 8.0, 2.0), ('product', None, None), ('product', 8.0, 5.0), ('company', None, None), ('company', None, None), ('company', None, None), ('company', 6.0, 7.0), ('region', None, None), ('region', 8.0, 2.0)]
+19:27:40 ok eu-europe-s-six-year-power-queue-and-the-end-of-cloud-ex | Frankfurt skyline | Frankfurt Skyline 2022 bei Nacht.jpg | CC BY-SA 4.0
+19:27:58 breaking-us-stock-exchanges-move-to-23-hour-trading-to-c | None | tried: [('source', 6.0, 5.0), ('source', 8.0, 7.0)]
+19:27:58 ok breaking-us-stock-exchanges-move-to-23-hour-trading-to-c | cited source image | Lead image from thenationalnews.com | Image from cited source
