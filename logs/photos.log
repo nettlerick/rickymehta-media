@@ -1,8 +1,3 @@
-19:28:23 1 posts need photos; doing up to 12
-19:28:53 vision gemini-flash-lite-latest: HTTP Error 503: Service Unavailable
-19:28:56 vision gemini-3-flash-preview: 'NoneType' object has no attribute 'group'
-19:28:57 vision gemini-3.5-flash-lite: HTTP Error 503: Service Unavailable
-19:30:34 vision gemini-flash-lite-latest: HTTP Error 503: Service Unavailable
-19:30:45 vision gemini-3-flash-preview: 'NoneType' object has no attribute 'group'
-19:30:54 uk-the-uk-sets-a-hard-deadline-for-the-under-16-social-m | Discord | tried: [('source', None, None), ('source', 7.0, 5.0), ('product', 1.0, 2.0), ('company', 6.0, 2.0), ('company', None, None), ('region', 6.0, 2.0), ('region', None, None), ('region', 6.0, 2.0), ('region', 7.0, 2.0)]
-19:30:55 ok uk-the-uk-sets-a-hard-deadline-for-the-under-16-social-m | City of London | St Paul's Cathedral, City of London and Blackfriars Bridge f | CC BY-SA 3.0
+07:25:01 1 posts need photos; doing up to 12
+07:25:36 breaking-uk-bans-ransomware-payments-for-critical-infras | None | tried: [('source', 8.0, 5.0), ('source', 6.0, 3.0), ('source', 7.0, 2.0), ('company', 8.0, 5.0)]
+07:25:36 ok breaking-uk-bans-ransomware-payments-for-critical-infras | UK Parliament Westminster London | London Parliament 2007-1.jpg | CC BY-SA 3.0
