@@ -1,0 +1,17 @@
+{
+ "provider": "scmp.com",
+ "title": "Lead image from scmp.com",
+ "author": "scmp.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 7.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/16/b014a87e-34cc-4dbd-8ac5-c962b57b15f2_fd832fe0.jpg?itok=mLwQSVJN&v=1797407621"
+}

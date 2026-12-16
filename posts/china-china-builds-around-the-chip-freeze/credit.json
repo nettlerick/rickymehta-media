@@ -1,0 +1,17 @@
+{
+ "provider": "scmp.com",
+ "title": "Lead image from scmp.com",
+ "author": "scmp.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 6.0,
+ "relevance": 10.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/15/a27b6e2d-0d7a-44da-b30b-ecc229de2362_a66f6f40.jpg?itok=1V6FonAs&v=1797320896"
+}
