@@ -1,12 +1,17 @@
 {
  "provider": "Wikimedia Commons",
- "title": "Blick vom Kaiserdom über Frankfurt zur Skyline.jpg",
- "author": "Jörg Braukmann",
+ "title": "Tunnel Belliard, coming out on Rue de la Loi.jpg",
+ "author": "Trougnouf",
  "author_url": "",
- "license": "CC BY-SA 4.0",
- "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
- "source_url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg",
- "library": true,
- "key": "library/EU/00.webp",
- "query": "EU library"
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Tunnel_Belliard,_coming_out_on_Rue_de_la_Loi.jpg",
+ "query": "Brussels European Quarter",
+ "camera": "FUJIFILM X-E2",
+ "quality": 8.0,
+ "relevance": 2.0,
+ "press": "",
+ "source_image": "",
+ "agency": "",
+ "key": "https://commons.wikimedia.org/wiki/File:Tunnel_Belliard,_coming_out_on_Rue_de_la_Loi.jpg"
 }
