@@ -1,3 +1,6 @@
-19:26:13 1 posts need photos; doing up to 12
-19:27:17 breaking-mistral-5-paris-builds-a-high-efficiency-wall-a | Mistral 5 | tried: [('press', 6.0, 7.0), ('source', 5.0, 2.0), ('source', 6.0, 5.0), ('product', None, None), ('product', None, None), ('region', None, None), ('region', 5.0, 2.0), ('region', 6.0, 2.0), ('region', 5.0, 2.0)]
-19:27:26 library breaking-mistral-5-paris-builds-a-high-efficiency-wall-a | EU | Blick vom Kaiserdom über Frankfurt zur Skyline.jpg
+07:26:51 2 posts need photos; doing up to 12
+07:27:38 breaking-anthropic-turns-scientist-as-thinking-machines | Thinking Machines real-time AI model | tried: [('press', 6.0, 2.0), ('press', 1.0, 2.0), ('source', 6.0, 2.0), ('source', 8.0, 5.0), ('company', 2.0, 2.0), ('company', 2.0, 2.0), ('company', 3.0, 1.0), ('company', 2.0, 2.0), ('region', None, None), ('region', None, None), ('region', None, None), ('region', None, None)]
+07:27:38 library breaking-anthropic-turns-scientist-as-thinking-machines | USA | San Francisco from Pier 7 September 2013 panorama edit.jpg
+07:27:55 search openverse 'Frankfurt skyline': HTTP Error 429: Too Many Requests
+07:28:11 breaking-mistral-5-paris-builds-a-high-efficiency-wall-a | Mistral 5 | tried: [('press', 6.0, 5.0), ('source', 4.0, 2.0), ('source', 6.0, 5.0), ('region', 8.0, 2.0)]
+07:28:12 ok breaking-mistral-5-paris-builds-a-high-efficiency-wall-a | Brussels European Quarter | Tunnel Belliard, coming out on Rue de la Loi.jpg | CC BY 4.0
