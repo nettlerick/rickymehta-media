@@ -1,0 +1,17 @@
+{
+ "provider": "scmp.com",
+ "title": "Lead image from scmp.com",
+ "author": "scmp.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 7.0,
+ "relevance": 10.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=Jt863FBZ&v=1797787790"
+}
