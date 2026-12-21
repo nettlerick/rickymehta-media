@@ -1,12 +1,17 @@
 {
  "provider": "Wikimedia Commons",
- "title": "Boston skyline from East Boston November 2016 panorama 3.jpg",
- "author": "King of Hearts",
+ "title": "Dubai Skyline reflection.jpg",
+ "author": "Tvisha2",
  "author_url": "",
  "license": "CC BY-SA 4.0",
  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
- "source_url": "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_East_Boston_November_2016_panorama_3.jpg",
- "library": true,
- "key": "library/UAE/02.webp",
- "query": "UAE library"
+ "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_reflection.jpg",
+ "query": "Dubai skyline",
+ "camera": "NIKON CORPORATION NIKON D5300",
+ "quality": 8.0,
+ "relevance": 5.0,
+ "press": "",
+ "source_image": "",
+ "agency": "",
+ "key": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_reflection.jpg"
 }
