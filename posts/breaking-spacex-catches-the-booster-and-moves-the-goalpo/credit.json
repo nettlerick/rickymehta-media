@@ -1,0 +1,17 @@
+{
+ "provider": "euronews.com",
+ "title": "Lead image from euronews.com",
+ "author": "euronews.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 9.0,
+ "relevance": 10.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://images.euronews.com/articles/stories/10/04/44/97/1200x675_cmsv2_0b20cd38-2107-5056-87c9-ae85d8095f16-10044497.jpg"
+}
