@@ -1,0 +1,17 @@
+{
+ "provider": "mistral.ai",
+ "title": "Mistral Discovery AI model (official press image)",
+ "author": "Mistral AI",
+ "author_url": "",
+ "license": "Official press image",
+ "license_url": "",
+ "source_url": "https://mistral.ai/news/mistral-discovery/",
+ "query": "official press image",
+ "camera": "",
+ "quality": 8.0,
+ "relevance": 8.0,
+ "press": true,
+ "source_image": "",
+ "agency": "",
+ "key": "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
+}
