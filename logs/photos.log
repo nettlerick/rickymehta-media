@@ -1,3 +1,7 @@
-11:25:42 1 posts need photos; doing up to 12
-11:26:24 usa-silicon-tethers-and-the-end-of-the-boring-black-slab | iPhone Duo | tried: [('source', 3.0, 5.0), ('source', 7.0, 5.0), ('source', 6.0, 2.0), ('company', None, None), ('company', None, None), ('company', None, None), ('company', None, None), ('region', None, None), ('region', None, None), ('region', None, None), ('region', None, None)]
-11:26:24 library usa-silicon-tethers-and-the-end-of-the-boring-black-slab | USA | San Francisco from Pier 7 September 2013 panorama edit.jpg
+15:25:35 2 posts need photos; doing up to 12
+15:26:13 uk-anthropic-s-london-bet-and-the-end-of-the-ai-flattery | Claude | tried: [('source', 3.0, 2.0), ('source', 3.0, 2.0), ('source', 7.0, 5.0), ('source', 8.0, 5.0), ('company', 6.0, 2.0), ('region', 9.0, 2.0)]
+15:26:14 ok uk-anthropic-s-london-bet-and-the-end-of-the-ai-flattery | City of London | City Hall, London, Spiral Staircase - 1.jpg | CC BY-SA 4.0
+15:26:25 search openverse 'San Francisco skyline': HTTP Error 429: Too Many Requests
+15:26:27 search openverse 'Silicon Valley': HTTP Error 429: Too Many Requests
+15:26:48 usa-silicon-tethers-and-the-end-of-the-boring-black-slab | iPhone Duo | tried: [('source', 3.0, 5.0), ('source', 7.0, 5.0), ('source', 6.0, 2.0), ('company', 7.0, 7.0)]
+15:26:48 ok usa-silicon-tethers-and-the-end-of-the-boring-black-slab | Apple Park Cupertino headquarters | Apple MacBook Pro 15" (2017).jpg | CC BY-SA 4.0
