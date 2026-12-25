@@ -1,12 +1,17 @@
 {
  "provider": "Wikimedia Commons",
- "title": "San Francisco from Pier 7 September 2013 panorama edit.jpg",
- "author": "King of Hearts",
+ "title": "Apple MacBook Pro 15\" (2017).jpg",
+ "author": "iMahesh",
  "author_url": "",
- "license": "CC BY-SA 3.0",
- "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
- "source_url": "https://commons.wikimedia.org/wiki/File:San_Francisco_from_Pier_7_September_2013_panorama_edit.jpg",
- "library": true,
- "key": "library/USA/05.webp",
- "query": "USA library"
+ "license": "CC BY-SA 4.0",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_Pro_15%22_(2017).jpg",
+ "query": "Apple Park Cupertino headquarters",
+ "camera": "Canon Canon EOS 200D",
+ "quality": 7.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": "",
+ "agency": "",
+ "key": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_Pro_15%22_(2017).jpg"
 }
