@@ -1,3 +1,6 @@
-15:26:14 1 posts need photos; doing up to 12
-15:26:39 breaking-china-drafts-a-kill-switch-for-autonomous-ai | China Draft AI Law | tried: [('source', 7.0, 5.0), ('region', None, None), ('region', None, None), ('region', None, None), ('region', None, None)]
-15:26:52 library breaking-china-drafts-a-kill-switch-for-autonomous-ai | China | The west panorama of Shenzhen2021.jpg
+19:25:25 2 posts need photos; doing up to 12
+19:25:50 eu-sovereignty-becomes-the-standard-for-european-scale | Airbus aircraft | tried: [('source', 8.0, 2.0), ('source', 8.0, 7.0)]
+19:25:50 ok eu-sovereignty-becomes-the-standard-for-european-scale | cited source image | Lead image from theregister.com | Image from cited source
+19:26:06 search openverse 'Shanghai Pudong skyline': HTTP Error 429: Too Many Requests
+19:26:30 breaking-china-drafts-a-kill-switch-for-autonomous-ai | China Draft AI Law | tried: [('source', 7.0, 5.0), ('product', 7.0, 2.0), ('product', 8.0, 2.0), ('product', 8.0, 2.0), ('product', 8.0, 2.0), ('region', 9.0, 5.0)]
+19:26:31 ok breaking-china-drafts-a-kill-switch-for-autonomous-ai | Shanghai Pudong skyline | Pudong Shanghai November 2017 panorama.jpg | CC BY-SA 4.0
