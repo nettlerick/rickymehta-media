@@ -1,0 +1,17 @@
+{
+ "provider": "theregister.com",
+ "title": "Lead image from theregister.com",
+ "author": "theregister.com",
+ "author_url": "",
+ "license": "Image from cited source",
+ "license_url": "",
+ "source_url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+ "query": "cited source image",
+ "camera": "",
+ "quality": 8.0,
+ "relevance": 7.0,
+ "press": "",
+ "source_image": true,
+ "agency": "",
+ "key": "https://image.theregister.com/5316470.jpg?imageId=5316470&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+}

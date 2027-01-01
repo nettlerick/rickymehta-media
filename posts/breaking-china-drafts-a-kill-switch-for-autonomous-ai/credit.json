@@ -1,12 +1,17 @@
 {
  "provider": "Wikimedia Commons",
- "title": "The west panorama of Shenzhen2021.jpg",
- "author": "Charlie fong",
+ "title": "Pudong Shanghai November 2017 panorama.jpg",
+ "author": "King of Hearts",
  "author_url": "",
  "license": "CC BY-SA 4.0",
  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
- "source_url": "https://commons.wikimedia.org/wiki/File:The_west_panorama_of_Shenzhen2021.jpg",
- "library": true,
- "key": "library/China/04.webp",
- "query": "China library"
+ "source_url": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+ "query": "Shanghai Pudong skyline",
+ "camera": "NIKON CORPORATION NIKON D750",
+ "quality": 9.0,
+ "relevance": 5.0,
+ "press": "",
+ "source_image": "",
+ "agency": "",
+ "key": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg"
 }
