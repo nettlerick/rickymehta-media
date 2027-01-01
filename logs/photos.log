@@ -1,3 +1,7 @@
-19:24:56 1 posts need photos; doing up to 12
-19:25:27 china-china-s-open-weight-flood-and-the-photonics-breakt | GLM-5.4 | tried: [('source', 8.0, 2.0), ('source', 9.0, 5.0), ('source', 8.0, 2.0), ('source', 8.0, 2.0), ('region', 7.0, 2.0)]
-19:25:28 ok china-china-s-open-weight-flood-and-the-photonics-breakt | Shenzhen skyline | Skyline of Shekou, Shenzhen.jpg | CC BY-SA 4.0
+07:26:39 2 posts need photos; doing up to 12
+07:27:26 december-2026-the-month-the-foundations-cracked | ChatGPT | tried: [('source', 7.0, 2.0), ('source', 8.0, 5.0), ('source', 7.0, 5.0), ('source', 3.0, 2.0), ('source', 8.0, 5.0), ('source', 6.0, 2.0), ('company', 8.0, 5.0)]
+07:27:27 ok december-2026-the-month-the-foundations-cracked | OpenAI office building | Münster, LVM -- 2017 -- 6351-7.jpg | CC BY-SA 4.0
+07:27:41 search openverse 'Shenzhen skyline': HTTP Error 429: Too Many Requests
+07:27:42 search openverse 'Shanghai Pudong skyline': HTTP Error 429: Too Many Requests
+07:27:53 breaking-huawei-and-deepseek-break-the-5-000-token-speed | Huawei Atlas 650E | tried: [('source', 6.0, 2.0), ('source', 4.0, 2.0), ('region', 9.0, 5.0)]
+07:27:54 ok breaking-huawei-and-deepseek-break-the-5-000-token-speed | Shanghai Pudong skyline | Pudong Shanghai November 2017 HDR panorama.jpg | CC BY-SA 4.0
